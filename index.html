@@ -1,0 +1,466 @@
+<!doctype html>
+
+<html class="no-js" lang="zxx">
+
+    <head>
+
+    	<!-- metas -->
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+       	<meta name="description" content="Mahlit Demeke - Full-Stack Web Developer Portfolio">
+		<meta name="keywords" content="full-stack developer, fullstack developer, web developer, portfolio, React, Node.js, JavaScript, HTML, CSS">
+
+		<!-- title -->
+		<title>Mahlit Demeke | Full-Stack Web Developer</title>
+
+		<!-- favicon -->
+        
+
+        <!-- bootstrap css -->
+		<link rel="stylesheet" href="css/bootstrap.min.css">
+
+		<!-- google fonts -->
+		<link href="https://fonts.googleapis.com/css?family=Montserrat:200,300,400,500,600,700,800,900" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700,800" rel="stylesheet">
+
+		<!-- owl carousel CSS -->
+		<link rel="stylesheet" href="css/owl.carousel.min.css">
+		<link rel="stylesheet" href="css/owl.theme.default.min.css">
+
+		<!-- magnific-popup CSS -->
+		<link rel="stylesheet" href="css/magnific-popup.css">
+
+		<!-- animate.min CSS -->
+		<link rel="stylesheet" href="css/animate.min.css">
+
+		<!-- Font Icon Core CSS -->
+		<link rel="stylesheet" href="css/font-awesome.min.css">
+		<link rel="stylesheet" href="css/et-line.css">
+
+		<!-- Core Style Css -->
+        <link rel="stylesheet" href="css/style.css">
+
+        <!--[if lt IE 9]-->
+		<script src="js/html5shiv.min.js"></script>
+		<!--[endif]-->
+
+    <style>
+.hero-new{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;color:#0b1b3b;background:radial-gradient(ellipse at 0% 100%,#fde7a8 0,rgba(253,231,168,0) 40%),linear-gradient(135deg,#fffdf8,#f7f3ec)}
+.hn-photo{position:absolute;top:80px;right:0;bottom:0;width:auto;aspect-ratio:782/941;max-width:55%;background:url(img/hero-banner.jpg) right bottom/contain no-repeat;-webkit-mask-image:linear-gradient(to right,transparent,#000 30%),linear-gradient(to bottom,transparent,#000 10%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 30%),linear-gradient(to bottom,transparent,#000 10%);mask-composite:intersect}
+.hn-container{position:relative;z-index:2;padding-top:100px;padding-bottom:50px}
+.hn-text{max-width:560px}
+.hn-badge{display:inline-block;border:2px solid #f59e0b;color:#0b1b3b;padding:9px 22px;border-radius:30px;font-weight:700;margin-bottom:26px;background:#fff}
+.hn-text h5{font-size:40px;font-weight:700;margin:0 0 0;color:#0b1b3b}
+.hn-text h5 i{display:inline-block;width:150px;height:3px;background:#f59e0b;vertical-align:middle;margin-left:14px}
+.hn-text h1{font-size:clamp(40px,5vw,72px);font-weight:800;line-height:1.05;margin:0 0 20px;color:#0b1b3b}
+.hn-text h1 span{color:#f59e0b}
+.hn-text p{font-size:19px;line-height:1.6;margin-bottom:22px;color:#1d2433}
+.hn-chips span{display:inline-block;background:#fff;border-radius:12px;padding:8px 14px;margin:0 8px 10px 0;font-size:14px;font-weight:600;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.hn-actions{margin:14px 0 28px;display:flex;flex-wrap:wrap;gap:16px}
+.hn-btn{background:#0b1b3b;color:#fff;padding:16px 32px;border-radius:40px;font-weight:700;display:inline-block;border:2px solid #0b1b3b}
+.hn-btn:hover,.hn-btn:focus{color:#f59e0b;text-decoration:none}
+.hn-btn-o{background:transparent;color:#0b1b3b}
+.hn-btn-o:hover,.hn-btn-o:focus{background:#0b1b3b;color:#fff}
+.hn-values span{display:inline-block;margin-right:22px;padding-left:12px;border-left:3px solid #f59e0b;font-weight:600;font-size:14px}
+.navbar-default:not(.nav-scroll) .navbar-nav > li > a,.navbar-default:not(.nav-scroll) .logo{color:#0b1b3b !important}
+.navbar-default:not(.nav-scroll) .navbar-nav > li > a:after{background:#0b1b3b}
+.navbar-default:not(.nav-scroll) .navbar-toggle .icon-bar{background:#0b1b3b}
+@media(max-width:1199px){.hn-text{max-width:460px}.hn-text h5{font-size:32px}.hn-text h5 i{width:60px}.hn-text p{font-size:17px}}
+@media(max-width:767px){
+.hero-new{display:block;min-height:0}
+.hn-photo{position:relative;top:0;bottom:auto;max-width:100%;width:100%;height:auto;aspect-ratio:782/941;max-height:none;margin-top:70px;background-size:cover !important;-webkit-mask-image:none;mask-image:none;background-position:center top}
+.hn-container{padding-top:24px}
+.hn-text{max-width:none}.hn-text h1{font-size:44px}.hn-text h5{font-size:28px}.hn-values span{display:block;margin-bottom:8px}
+}
+.navbar-default:not(.nav-scroll){background:rgba(255,253,248,.95);padding:0 0 12px;box-shadow:0 4px 20px rgba(0,0,0,.06)}
+.navbar-default:not(.nav-scroll) .logo{padding-top:22px}
+</style>
+<style>
+.hero .content .ab-lead{font-size:22px;font-weight:600;color:#0b1b3b;line-height:1.5;margin-bottom:16px}
+.ab-cards{margin:22px 0 10px}
+.ab-card{background:#fff;border-radius:12px;padding:20px 16px;margin-bottom:16px;box-shadow:0 8px 24px rgba(0,0,0,.07);border-top:3px solid #f59e0b;height:100%}
+.ab-card i{font-size:24px;color:#f59e0b;margin-bottom:10px;display:block}
+.ab-card h6{margin:0 0 6px;font-weight:700}
+.ab-card p{font-size:14px;margin:0;line-height:1.5}
+.ab-facts{list-style:none;padding:0;margin:14px 0 26px}
+.ab-facts li{padding:7px 0;border-bottom:1px solid #eee;font-size:15px}
+</style>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mahlit Demeke | Full-Stack Web Developer">
+<meta property="og:description" content="Portfolio of Mahlit Demeke: React, Node.js, Express and MySQL projects.">
+<meta name="twitter:card" content="summary">
+<style>
+.services .row{display:flex;flex-wrap:wrap}
+.services .row:before,.services .row:after{display:none}
+.services .row>[class*=col-]{display:flex;margin-bottom:30px}
+.services .row>[class*=col-] .item{width:100%;margin-bottom:0 !important;height:auto}
+.portfolio .filtering .active{color:#f59e0b !important;font-weight:700}
+.pj-cap{text-align:left;padding:14px 4px 6px}
+.pj-cap h6{font-weight:700;margin:0 0 4px}
+.pj-cap p{font-size:14px;margin:0 0 6px;line-height:1.5}
+.pj-cap span{font-size:12px;color:#d97706;font-weight:600}
+</style>
+<style>
+.portfolio .items{margin-bottom:30px;display:flex}
+.pj-card{background:#fff;border-radius:16px;box-shadow:0 10px 30px rgba(11,27,59,.10);overflow:hidden;transition:transform .3s,box-shadow .3s;width:100%;display:flex;flex-direction:column}
+.pj-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(11,27,59,.18)}
+.pj-card .item-img{overflow:hidden;border-radius:0}
+.pj-card .item-img img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;transition:transform .5s}
+.pj-card:hover .item-img img{transform:scale(1.05)}
+.pj-card .pj-cap{padding:20px 22px 22px;flex:1}
+.pj-card .pj-cap h6{font-size:20px;font-weight:700;color:#0b1b3b;margin-bottom:8px}
+.pj-card .pj-cap p{font-size:15px;color:#555;margin-bottom:14px;min-height:72px}
+.pj-cap span em{display:inline-block;font-style:normal;background:#fff4dc;color:#b45309;font-size:12px;font-weight:600;border-radius:20px;padding:4px 11px;margin:0 6px 6px 0}
+</style>
+<style>
+.pj-hl{list-style:none;padding:0;margin:0 0 14px}
+.pj-hl li{position:relative;padding-left:18px;font-size:14px;color:#333;margin-bottom:4px;line-height:1.5}
+.pj-hl li:before{content:"\2713";position:absolute;left:0;color:#f59e0b;font-weight:700}
+.pj-card .pj-cap p{min-height:0}
+.pj-card .pj-cap{min-height:250px}
+.pj-card .pj-cap{display:flex;flex-direction:column}
+.pj-card .pj-cap span{margin-top:auto}
+.ab-cards{display:flex;flex-wrap:wrap}
+.ab-cards>[class*=col-]{display:flex}
+.ab-cards:before,.ab-cards:after{display:none}
+.ab-card{width:100%}
+</style>
+<style>.info .item p,.info .item p a{overflow-wrap:normal;word-break:normal;color:inherit;font-size:13px}.info .item p a[href*=github]{white-space:nowrap}.info .item{padding-left:14px;padding-right:14px}.info .item p a:hover{color:#f59e0b}</style>
+</head>
+    
+    <body>
+
+    	<!-- ====== Preloader ======  -->
+	    <div class="loading">
+			<div class="load-circle">
+			</div>
+		</div>
+		<!-- ======End Preloader ======  -->
+
+		<!-- ====== Navgition ======  -->
+		<nav class="navbar navbar-default">
+		  <div class="container">
+		    <!-- Brand and toggle get grouped for better mobile display -->
+		    <div class="navbar-header">
+		      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#nav-icon-collapse" aria-expanded="false">
+		        <span class="sr-only">Toggle navigation</span>
+		        <span class="icon-bar"></span>
+		        <span class="icon-bar"></span>
+		        <span class="icon-bar"></span>
+		      </button>
+
+		       <!-- logo -->
+		      <a class="logo" href="#">Mahlit</a>
+
+		    </div>
+
+		    <!-- Collect the nav links, and other content for toggling -->
+		    <div class="collapse navbar-collapse" id="nav-icon-collapse">
+		      
+			  <!-- links -->
+		      <ul class="nav navbar-nav navbar-right">
+		        <li><a href="#" data-scroll-nav="0" class="active">Home</a></li>
+		        <li><a href="#" data-scroll-nav="1">About</a></li>
+		        <li><a href="#" data-scroll-nav="2">Services</a></li>
+		        <li><a href="#" data-scroll-nav="3">Works</a></li>
+		        
+		        
+		        <li><a href="#" data-scroll-nav="4">Contact</a></li>
+		      </ul>
+		    </div><!-- /.navbar-collapse -->
+		  </div><!-- /.container -->
+		</nav>
+		<!-- ====== End Navgition ======  -->
+
+		<!-- ====== Header ======  -->
+		<section id="home" class="hero-new" data-scroll-index="0">
+			<div class="hn-photo" role="img" aria-label="Mahlit Demeke at her laptop"></div>
+			<div class="container hn-container">
+				<div class="hn-text">
+					<span class="hn-badge">&lt;/&gt; Full-Stack Web Developer</span>
+					<h5>Hi, I&rsquo;m <i></i></h5>
+					<h1>Mahlit <span>Demeke</span></h1>
+					<p>I&rsquo;m a passionate <b>Full-Stack Web Developer</b> who loves building modern, scalable, responsive and user-friendly web applications.</p>
+					<div class="hn-chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Bootstrap</span><span>React</span><span>Node.js</span><span>Express</span><span>MySQL</span></div>
+					<div class="hn-actions">
+						<a href="#" data-scroll-nav="3" class="hn-btn">View My Work &rarr;</a>
+						<a href="Mahlit_Demeke_CV.pdf" download class="hn-btn hn-btn-o">&#8681; Download CV</a>
+					</div>
+					<div class="hn-values"><span>Build Innovative Solutions</span><span>Clean &amp; Scalable Code</span><span>Better Web Experience</span></div>
+				</div>
+			</div>
+		</section>
+		<!-- ====== End Header ======  -->
+
+		<!-- ====== Hero ======  -->
+		<section class="hero section-padding pb-70" data-scroll-index="1">
+			<div class="container">
+				<div class="row">
+
+					<!-- hero image -->
+					<div class="col-md-5">
+						<div class="hero-img mb-30">
+							<img src="img/hero.jpg" alt="Mahlit Demeke">
+						</div>
+					</div>
+
+					<!-- content -->
+					<div class="col-md-7">
+						<div class="content mb-30">
+							<h3>About Me.</h3>
+							<span class="sub-title">Full-Stack Web Developer &middot; Addis Ababa, Ethiopia</span>
+							<p class="ab-lead">I turn ideas into web applications that are clean, fast, and easy to use.</p>
+							<p>Hi, I&rsquo;m <b>Mahlit Demeke</b>, a full-stack web developer. I studied full-stack web development at Evangadi, and I come from an engineering background, so I bring the same step-by-step, problem-solving approach to my code.</p>
+							<p>I work on both sides of a web app: responsive interfaces with <b>React</b> and <b>Bootstrap</b>, and the servers and databases behind them with <b>Node.js</b>, <b>Express</b> and <b>MySQL</b>. Recent projects include a Netflix-style movie browser, an AI chat bot for programming questions, and an AI-powered Q&amp;A forum.</p>
+
+							<div class="row ab-cards">
+								<div class="col-sm-4"><div class="ab-card"><i class="fa fa-desktop"></i><h6>Frontend</h6><p>HTML, CSS, Bootstrap, JavaScript, React</p></div></div>
+								<div class="col-sm-4"><div class="ab-card"><i class="fa fa-server"></i><h6>Backend</h6><p>Node.js, Express, REST APIs</p></div></div>
+								<div class="col-sm-4"><div class="ab-card"><i class="fa fa-database"></i><h6>Data &amp; AI</h6><p>MySQL, Gemini API integration</p></div></div>
+							</div>
+
+							<a href="Mahlit_Demeke_CV.pdf" download><span class="buton buton-bg">Download CV</span></a>
+							<a href="#0" data-scroll-nav="4">
+								<span class="buton">Contact Me</span>
+							</a>
+
+						</div>
+					</div>
+				</div><!-- /row -->
+			</div><!-- /container -->
+		</section>
+		<!-- ====== End Hero ======  -->
+
+		<!-- ====== Services ======  -->
+		<section class="services section-padding bg-gray text-center pb-70" data-scroll-index="2">
+			<div class="container">
+
+				<!-- section heading -->
+				<div class="section-head">
+					<h3>Services.</h3>
+				</div>
+
+				<div class="row">
+
+					<!-- items -->
+					<div class="col-md-3 col-sm-6">
+						<div class="item">
+							<span class="icon"><i class="fa fa-code" aria-hidden="true"></i></span>
+							<h6>Frontend Development</h6>
+							<p>Building responsive and interactive UIs using HTML, CSS, JavaScript, and React. Focused on performance and great user experience.</p>
+						</div>
+					</div>
+					<div class="col-md-3 col-sm-6">
+						<div class="item">
+							<span class="icon"><i class="fa fa-server" aria-hidden="true"></i></span>
+							<h6>Backend Development</h6>
+							<p>Developing RESTful APIs and server-side applications with Node.js and Express. Secure, scalable, and well-structured code.</p>
+						</div>
+					</div>
+					
+					<div class="col-md-3 col-sm-6">
+						<div class="item">
+							<span class="icon"><i class="fa fa-plug" aria-hidden="true"></i></span>
+							<h6>API Integration</h6>
+							<p>Integrating third-party APIs and building custom REST APIs. Connecting frontend and backend seamlessly.</p>
+						</div>
+					</div>
+					<div class="col-md-3 col-sm-6">
+						<div class="item">
+							<span class="icon"><i class="fa fa-television" aria-hidden="true"></i></span>
+							<h6>Responsive Design</h6>
+							<p>Creating layouts that look great on mobile, tablet, and desktop using Bootstrap and modern CSS. Clean, consistent design on every screen.</p>
+						</div>
+					</div>
+					
+				</div><!-- /row -->
+			</div><!-- /container -->
+		</section>
+		<!-- ====== End Services ======  -->
+
+		<!--====== Portfolio ======-->
+		<section class="portfolio section-padding pb-70" data-scroll-index="3">
+			<div class="container">
+				<div class="row">
+
+					<!-- section heading -->
+					<div class="section-head">
+						<h3>Portfolio.</h3>
+					</div>
+
+					<!-- filter links -->
+					<div class="filtering text-center mb-50">
+						<span data-filter='*' class="active">All</span>
+						<span data-filter='.frontend'>Frontend</span>
+						<span data-filter='.fullstack'>Full-Stack</span>
+						
+					</div>
+
+					<!-- gallery -->
+					<div class="gallery text-center">
+
+						<div class="col-md-4 col-sm-6 items frontend"><div class="pj-card"><div class="item-img"><img src="img/portfolio/1.jpg" alt="Netflix Clone">
+<div class="item-img-overlay"><div class="overlay-info v-middle text-center"><h6 class="sm-titl">Netflix Clone</h6><div class="icons">
+<span class="icon"><a href="https://github.com/mahid377/my-netflix-clone" aria-label="GitHub repository: Netflix Clone" target="_blank" rel="noopener noreferrer"><i class="fa fa-github" aria-hidden="true"></i></a></span>
+<span class="icon link"><a href="img/portfolio/1.jpg" aria-label="View screenshot"><i class="fa fa-search-plus" aria-hidden="true"></i></a></span>
+</div></div></div></div>
+<div class="pj-cap"><h6>Netflix Clone</h6><p>Movie browsing UI built with React.</p><ul class="pj-hl"><li>Trending and top-rated rows from the TMDB API</li><li>Responsive browsing UI with slider rows</li></ul><span><em>React</em><em>Axios</em><em>Swiper</em></span></div></div></div>
+<div class="col-md-4 col-sm-6 items fullstack"><div class="pj-card"><div class="item-img"><img src="img/portfolio/2.jpg" alt="AI Chatbot">
+<div class="item-img-overlay"><div class="overlay-info v-middle text-center"><h6 class="sm-titl">AI Chatbot</h6><div class="icons">
+<span class="icon"><a href="https://github.com/mahid377/my-ChatGpt" aria-label="GitHub repository: AI Chatbot" target="_blank" rel="noopener noreferrer"><i class="fa fa-github" aria-hidden="true"></i></a></span>
+<span class="icon link"><a href="img/portfolio/2.jpg" aria-label="View screenshot"><i class="fa fa-search-plus" aria-hidden="true"></i></a></span>
+</div></div></div></div>
+<div class="pj-cap"><h6>AI Chatbot</h6><p>Chat app for programming and IT questions.</p><ul class="pj-hl"><li>Replies with formatted code blocks</li><li>Conversations saved in MySQL</li></ul><span><em>React</em><em>Express</em><em>MySQL</em><em>Gemini API</em></span></div></div></div>
+<div class="col-md-4 col-sm-6 items fullstack"><div class="pj-card"><div class="item-img"><img src="img/portfolio/3.jpg" alt="AI Forum (Evangadi)">
+<div class="item-img-overlay"><div class="overlay-info v-middle text-center"><h6 class="sm-titl">AI Forum (Evangadi)</h6><div class="icons">
+<span class="icon"><a href="https://github.com/mahid377/my-evangadi-forum" aria-label="GitHub repository: AI Forum" target="_blank" rel="noopener noreferrer"><i class="fa fa-github" aria-hidden="true"></i></a></span>
+<span class="icon link"><a href="img/portfolio/3.jpg" aria-label="View screenshot"><i class="fa fa-search-plus" aria-hidden="true"></i></a></span>
+</div></div></div></div>
+<div class="pj-cap"><h6>AI Forum (Evangadi)</h6><p>Q&amp;A forum built for Evangadi learners.</p><ul class="pj-hl"><li>Registration, login and question threads</li><li>Keyword and AI similarity search, plus course-document upload</li></ul><span><em>React</em><em>Express</em><em>MySQL</em><em>Gemini API</em></span></div></div></div>
+</div></div></div></section>
+<!--====== End Portfolio ======-->
+
+		<!--====== Contact ======-->
+		<section class="contact section-padding" data-scroll-index="4">
+			<div class="container">
+				<div class="row">
+					
+					<!-- section heading -->
+					<div class="section-head">
+						<h3>Contact Me.</h3>
+					</div>
+
+					<div class="col-md-offset-1 col-md-10">
+
+						<!-- contact info -->
+						<div class="info text-center mb-50">
+
+							<div class="col-md-3 col-sm-6">
+								<div class="item">
+									<span class="icon"><i class="fa fa-location-arrow" aria-hidden="true"></i></span>
+									<h6>Location</h6>
+									<p>Addis Ababa, Ethiopia</p>
+								</div>
+							</div>
+
+							<div class="col-md-3 col-sm-6">
+								<div class="item">
+									<span class="icon"><i class="fa fa-envelope" aria-hidden="true"></i></span>
+									<h6>Email</h6>
+									<p><a href="mailto:mahlitdemeke643@gmail.com">mahlitdemeke643@<wbr>gmail.com</a></p>
+								</div>
+							</div>
+
+							<div class="col-md-3 col-sm-6">
+								<div class="item">
+									<span class="icon"><i class="fa fa-github" aria-hidden="true"></i></span>
+									<h6>GitHub</h6>
+									<p><a href="https://github.com/mahid377" target="_blank" rel="noopener noreferrer">github.com/mahid377</a></p>
+								</div>
+							</div>
+
+							<div class="col-md-3 col-sm-6">
+								<div class="item">
+									<span class="icon"><i class="fa fa-linkedin" aria-hidden="true"></i></span>
+									<h6>LinkedIn</h6>
+									<p><a href="https://www.linkedin.com/in/mahlit-demeke-ba4804457" target="_blank" rel="noopener noreferrer">Mahlit Demeke</a></p>
+								</div>
+							</div>
+							<div class="clearfix"></div>
+						</div>
+
+						<!-- contact form -->
+						<form class="form" id="contact-form" method="post" action="https://formspree.io/f/mdezpono">
+		                    <div class="messages" role="status" aria-live="polite"></div>
+
+		                    <div class="controls">
+
+		                        <div class="row">
+		                            <div class="col-md-6">
+		                                <div class="form-group">
+		                                    <label for="form_name" class="sr-only">Name</label>
+		                                    <input id="form_name" type="text" name="name" placeholder="Name" required="required">
+		                                </div>
+		                            </div>
+
+		                             <div class="col-md-6">
+		                                <div class="form-group">
+		                                    <label for="form_email" class="sr-only">Email</label>
+		                                    <input id="form_email" type="email" name="email" placeholder="Email" required="required">
+		                                </div>
+		                            </div>
+		                        </div>
+		                        <div class="row">
+		                            <div class="col-md-12">
+		                                <div class="form-group">
+		                                    <label for="form_message" class="sr-only">Message</label>
+		                                    <textarea id="form_message" name="message" placeholder="Message" rows="4" required="required"></textarea>
+		                                </div>
+
+		                                <input type="submit" value="Submit" class="buton buton-bg">
+		                            </div>
+		                        </div>
+		                    </div>
+		                </form>
+
+					</div>
+				</div><!-- /row -->
+			</div><!-- /container -->
+		</section>
+		<!--====== End Contact ======-->
+
+		<!--====== Footer ======-->
+		<footer>
+			<div class="container text-center">
+				<div class="row">
+					<p>Copyright &copy; 2026 Mahlit Demeke | Full-Stack Web Developer — All Rights Reserved</p>
+				</div>
+			</div>
+		</footer>
+		<!--====== End Footer ======-->
+
+
+
+       
+        <!-- jQuery -->
+		<script src="https://code.jquery.com/jquery-3.0.0.min.js"></script>
+		<script src="https://code.jquery.com/jquery-migrate-3.0.0.min.js"></script>
+
+	  	<!-- bootstrap -->
+		<script src="js/bootstrap.min.js"></script>
+
+		<!-- scrollIt -->
+		<script src="js/scrollIt.min.js"></script>
+
+		<!-- magnific-popup -->
+		<script src="js/jquery.magnific-popup.min.js"></script>
+
+		<!-- owl carousel -->
+		<script src="js/owl.carousel.min.js"></script>
+
+		<!-- stellar js -->
+		<script src="js/jquery.stellar.min.js"></script>
+
+		<!-- animated.headline -->
+		<script src="js/animated.headline.js"></script>
+
+      	<!-- jquery.waypoints.min js -->
+	  	<script src="js/jquery.waypoints.min.js"></script>
+
+	  	<!-- jquery.counterup.min js -->
+	  	<script src="js/jquery.counterup.min.js"></script>
+
+      	<!-- isotope.pkgd.min js -->
+      	<script src="js/isotope.pkgd.min.js"></script>
+
+      	<!-- validator js -->
+      	<script src="js/validator.js"></script>
+
+      	<!-- custom script -->
+        <script src="js/custom.js"></script>
+
+    </body>
+</html>
